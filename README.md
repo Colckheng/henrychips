@@ -1,8 +1,18 @@
 # Henry 工作站（henrychips）
 
-> 仓库名是 `henrychips`，但**代码里的产品定位是「个人工作站」**——根 `package.json` 的 `name` 是 `personal-workstation`，Electron 应用名是「Henry 工作站」，MCP server 名是 `personal-workstation`，Web 标题是「Henry 工作站 · 个人工具空间」。下文以代码里的定位为准。
-
 一个**本地优先的个人工具工作站**：把文件、文本、表格、PDF、网页、影音等日常处理能力收敛成**一套工具**，再把这套工具同时接到**网页工作台、命令行、MCP（AI 客户端）**三个入口上。工具永远跑在你自己这台机器上；数据不出本机。
+
+![Henry 工作站网页工作台](docs/assets/readme/workbench.png)
+
+**本地试用**（Node.js ≥ 22.13）：
+
+```bash
+git clone https://github.com/Colckheng/henrychips.git && cd henrychips
+npm install && npm run build
+npm start   # 打开 http://127.0.0.1:4318
+```
+
+> 仓库名是 `henrychips`，但**代码里的产品定位是「个人工作站」**——根 `package.json` 的 `name` 是 `personal-workstation`，Electron 应用名是「Henry 工作站」，MCP server 名是 `personal-workstation`，Web 标题是「Henry 工作站 · 个人工具空间」。下文以代码里的定位为准。
 
 ---
 
